@@ -4,7 +4,7 @@ If the activation log from certain date needs to be uploaded to [LoTW](http://ww
 
 `20130331SOTAREF create log /home/my0call/Downloads/mylog.csv sotaMY0CALL -S QSO_DATE=20130331`
 
-The filter file _sotaMy0CALL_ could be a line like
+The filter file _sotaMY0CALL_ could be a line like
 
 `| adifmerg -f - -o -R MY_SOTA=SOTA -A MY_COUNTRY=Finland,MY_ITU_ZONE=18,MY_CQ_ZONE=15`
 
