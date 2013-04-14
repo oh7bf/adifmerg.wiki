@@ -8,6 +8,14 @@ The filter _sotaMy0CALL_ could be a line like
 
 `| adifmerg -f - -o -R MY_SOTA=SOTA -A MY_COUNTRY=Finland,MY_ITU_ZONE=18,MY_CQ_ZONE=15`
 
+After the log file has been created it is useful to check how it looks like with command
+
+`20130331SOTAREF list verbosed`
+
+If any corrections are needed or more data needs to be added like activation grid square, county, rig or used power, the file can be edited with
+
+`20130331SOTAREF edit diff`  
+
 The log file 20130331SOTAREF.adi is then exported for signing and uploading to LoTW
 
 `20130331SOTAREF export lotw`
