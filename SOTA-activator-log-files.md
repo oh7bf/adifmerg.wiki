@@ -1,4 +1,4 @@
-The SOTA activation log files are usually typed directly into the [database](http://www.sotadata.org.uk/). It could be useful to keep a copy of the activation log on the local disk. The database allows saving of the log as a comma separated value QSO list. 
+The SOTA activation paper logs are usually typed directly into the [database](http://www.sotadata.org.uk/). Sometimes it is useful to keep a copy of the activation log on local computer disk. The database allows saving the log as a comma separated value (CSV) QSO list. 
 
 If the activation log from certain date needs to be uploaded to [LoTW](http://www.arrl.org/logbook-of-the-world) too, the QSOs from that date can be used to create an ADIF-file with **qsorep** command **create**. For example for an activation that took place on March 31 2013 from summit _SOTAREF_ with station call sign MY0CALL the ADIF-log file 20130331SOTAREF.adi is created
 
