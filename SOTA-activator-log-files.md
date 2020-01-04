@@ -20,4 +20,4 @@ The log file 20130331SOTAREF.adi is then exported for signing and uploading to L
 
 `20130331SOTAREF export lotw`
 
-Now the new file lotw/20130331SOTAREF_lotw.adi can be signed with the **tqsl** program and uploaded to LoTW.
+Now the new file lotw/20130331SOTAREF_lotw.adi can be signed with the **TQSL** program and uploaded to LoTW. The station location information with grid square locator and county are given again in the **TQSL** program as part of electronic log signing procedure.
