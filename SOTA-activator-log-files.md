@@ -24,7 +24,7 @@ log: 20130331SOTAREF create log /home/my0call/Downloads/mylog.csv sotaMY0CALL -S
 ```
 
 
-The filter file _sotaMY0CALL_, located in `QsoRepository/filter` could be a line like
+The filter file _sotaMY0CALL_, located in `QsoRepository/filter`, could be a line like
 
 `| adifmerg -f - -o -R MY_SOTA=SOTA -A MY_COUNTRY=Finland,MY_ITU_ZONE=18,MY_CQ_ZONE=15`
 
