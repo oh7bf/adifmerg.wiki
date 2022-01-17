@@ -16,7 +16,7 @@ my %cconv = ("Band" => "BAND",
 ...);
 ```
 
-If the activation log from certain date needs to be uploaded to [LoTW](http://www.arrl.org/logbook-of-the-world) too, the QSOs from that date can be used to create an ADIF-file with `qsorep` command **create**. For example for an activation that took place on March 31 2013 from summit _SOTAREF_ with station call sign MY0CALL the ADIF-log file `20130331SOTAREF.adi` is created
+If an activation log from certain date needs to be uploaded to [LoTW](http://www.arrl.org/logbook-of-the-world) too, the QSOs from that date can be used to create an ADIF-file with `qsorep` command **create**. For example for an activation that took place on March 31 2013 from summit _SOTAREF_ with station call sign MY0CALL the ADIF-log file `20130331SOTAREF.adi` is created
 
 ```bash
 qsorep -l QsoRepository/
