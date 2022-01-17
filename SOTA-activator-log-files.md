@@ -1,6 +1,12 @@
 SOTA activation paper logs are usually typed directly into the [database](http://www.sotadata.org.uk/). Sometimes it is useful to keep a copy of the activation log on local computer disk. The database allows saving the log as a comma separated value (CSV) QSO list. 
 
-**adifmerg** can convert the CSV-file to ADIF using header line that defines columns in the CSV-file. If header is missing it needs to be added. The conversion hash `%cconv` can be edited for custom columns.
+**adifmerg** can convert the CSV-file to ADIF using header line that defines columns in the CSV-file. If header is missing it needs to be added. Typically the header line looks like following.
+
+```csv
+X,Call (my call),Full Reference (my summit),Date,Time,Band,Mode,Call (his call),Full Reference (his summit),Comments
+```
+
+The conversion hash `%cconv` can be edited for custom columns.
 
 ```perl
 # csv record convertion hash
