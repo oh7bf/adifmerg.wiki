@@ -1,5 +1,15 @@
 SOTA activation paper logs are usually typed directly into the [database](http://www.sotadata.org.uk/). Sometimes it is useful to keep a copy of the activation log on local computer disk. The database allows saving the log as a comma separated value (CSV) QSO list. 
 
+**adifmerg** can convert the CSV-file to ADIF using header line that defines columns in the CSV-file. If header is missing it needs to be added. The conversion hash _%cconv_ can be edited for custom columns.
+
+```
+# csv record convertion hash
+my %cconv = ("Band" => "BAND",
+             "Full reference" => "SOTA_REF",
+             "Station worked" => "CALL",
+...);
+```
+
 If the activation log from certain date needs to be uploaded to [LoTW](http://www.arrl.org/logbook-of-the-world) too, the QSOs from that date can be used to create an ADIF-file with **qsorep** command **create**. For example for an activation that took place on March 31 2013 from summit _SOTAREF_ with station call sign MY0CALL the ADIF-log file 20130331SOTAREF.adi is created
 
 `20130331SOTAREF create log /home/my0call/Downloads/mylog.csv sotaMY0CALL -S QSO_DATE=20130331`
