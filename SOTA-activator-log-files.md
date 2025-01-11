@@ -11,8 +11,8 @@ The conversion hash `%cconv` can be edited for custom columns.
 ```perl
 # csv record convertion hash
 my %cconv = ("Band" => "BAND",
-             "Full reference" => "SOTA_REF",
-             "Station worked" => "CALL",
+             "Full reference (his summit)" => "SOTA_REF",
+             "Call (his call)" => "CALL",
 ...);
 ```
 
